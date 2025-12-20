@@ -1,0 +1,20 @@
+internal/modules/cjs/loader.js:934
+  throw err;
+  ^
+
+Error: Cannot find module 'express'
+Require stack:
+- /home/sofa/projectSSD/vuln-node.js-express.js-app/src/server.js
+    at Function.Module._resolveFilename (internal/modules/cjs/loader.js:931:15)
+    at Function.Module._load (internal/modules/cjs/loader.js:774:27)
+    at Module.require (internal/modules/cjs/loader.js:1003:19)
+    at require (internal/modules/cjs/helpers.js:107:18)
+    at Object.<anonymous> (/home/sofa/projectSSD/vuln-node.js-express.js-app/src/server.js:3:17)
+    at Module._compile (internal/modules/cjs/loader.js:1114:14)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:1143:10)
+    at Module.load (internal/modules/cjs/loader.js:979:32)
+    at Function.Module._load (internal/modules/cjs/loader.js:819:12)
+    at Function.executeUserEntryPoint [as runMain] (internal/modules/run_main.js:75:12) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/home/sofa/projectSSD/vuln-node.js-express.js-app/src/server.js' ]
+}

